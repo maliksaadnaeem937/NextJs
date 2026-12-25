@@ -1,5 +1,10 @@
 # Dev Connect
 
+![blog preview](preview.png)
+
+The post editor shows live character and word counts. Preview the draft, return to editing, or save directly. If the request fails, the current draft remains in the editor until you navigate away or reload. The screenshot shows a sample post in a component test.
+
+
 A social media application built with **Next.js 15**, **React Query**, **MongoDB**, and **JWT authentication**. This app includes account signup with email verification, protected user sessions, profile management, post creation, likes, comments, and user search.
 
 ## Key Features
