@@ -4,7 +4,6 @@ import axios from "@lib/axios";
 import { asyncHandler } from "@lib/asyncHandler";
 import toast from "react-hot-toast";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL||"https://next-js-one-ivory.vercel.app/api";
 export default function ResendCodeButton({ email, loading: initialLoading }) {
   const [loading, setLoading] = useState(false);
 
@@ -15,7 +14,7 @@ const handleResend = async () => {
   const toastId = toast.loading("Resending code...");
 
   const [error, res] = await asyncHandler(
-    axios.post(`${API_URL}/auth/resend-code`, { email })
+    axios.post(`/auth/resend-code`, { email })
   );
 
   toast.dismiss(toastId);

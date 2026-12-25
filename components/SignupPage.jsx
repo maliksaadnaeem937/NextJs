@@ -4,8 +4,6 @@ import Link from "next/link";
 import axios from "@lib/axios";
 import { asyncHandler } from "@lib/asyncHandler";
 import toast from "react-hot-toast";
-const API_URL =
-  process.env.NEXT_PUBLIC_API_URL || "https://next-js-one-ivory.vercel.app/api";
 export default function SignupPage() {
   const [formData, setFormData] = useState({
     name: "",
@@ -52,7 +50,7 @@ export default function SignupPage() {
     const toastId = toast.loading("Signing up...");
 
     const [error, res] = await asyncHandler(
-      axios.post(`${API_URL}/auth/register`, formData, {
+      axios.post(`/auth/register`, formData, {
         withCredentials: true,
       })
     );

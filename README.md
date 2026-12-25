@@ -108,3 +108,7 @@ npm run build
 - Use the `@components/*`, `@models/*`, and `@lib/*` aliases defined in `jsconfig.json`
 - Tailwind CSS is configured via `tailwind.config.js` and `postcss.config.mjs`
 - The app relies on secure cookie handling for auth, so test in a supported browser environment.
+
+### Local verification
+
+The browser uses the same origin at /api by default. Set NEXT_PUBLIC_API_URL only for a separate API, including its /api suffix. Use a dedicated MongoDB database and set LOCAL_SMTP_PORT to the port of a local SMTP inbox on 127.0.0.1 for signup tests. Set EMAIL_USER for the sender address. Leave LOCAL_SMTP_PORT unset for Gmail delivery.

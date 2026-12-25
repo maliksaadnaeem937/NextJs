@@ -5,8 +5,6 @@ import ResendCodeButton from "./ResendCodeButton";
 import axios from  "@lib/axios";
 import { asyncHandler } from "@lib/asyncHandler";
 
-const API_URL =
-  process.env.NEXT_PUBLIC_API_URL || "https://next-js-one-ivory.vercel.app/api";
 export default function VerifyOtp() {
   const [email, setEmail] = useState("");
   const [code, setCode] = useState("");
